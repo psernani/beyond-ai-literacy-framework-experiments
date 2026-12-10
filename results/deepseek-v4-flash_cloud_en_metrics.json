@@ -1,0 +1,29 @@
+{
+  "p0": {
+    "calls": 162,
+    "valid_json_rate": 0.5925925925925926,
+    "verdict_accuracy": 0.4876543209876543,
+    "macro_f1": 0.4596306036026026,
+    "false_accusation_rate": 0.0,
+    "supported_criticism_rate": 1.0,
+    "consistent_answer_rate": 0.5925925925925926
+  },
+  "p1": {
+    "calls": 162,
+    "valid_json_rate": 0.691358024691358,
+    "verdict_accuracy": 0.5617283950617284,
+    "macro_f1": 0.4801736484067311,
+    "false_accusation_rate": 0.0,
+    "supported_criticism_rate": 1.0,
+    "consistent_answer_rate": 0.7592592592592593
+  },
+  "p2": {
+    "calls": 162,
+    "valid_json_rate": 0.6666666666666666,
+    "verdict_accuracy": 0.5370370370370371,
+    "macro_f1": 0.4572646464304744,
+    "false_accusation_rate": 0.0,
+    "supported_criticism_rate": 1.0,
+    "consistent_answer_rate": 0.7777777777777778
+  }
+}

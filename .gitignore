@@ -1,0 +1,10 @@
+.*/
+__pycache__/
+*.py[cod]
+data/raw/
+data/raw_documents.jsonl
+data/source_provisions.jsonl
+data/synthetic_answers.jsonl
+data/gold_annotations.jsonl
+results/mock_smoke/
+fullPaper/
